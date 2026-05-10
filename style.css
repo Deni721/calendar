@@ -1,0 +1,26 @@
+
+#calendar{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+}
+
+#table th,#table td{
+    padding: 8px 12px;
+    border: thin solid black;
+    font-size: 18px;
+
+}
+
+.toggler_year {
+    display: flex;
+    justify-content:center;
+    column-gap:80px ;
+}
+
+a{
+    text-decoration: none;
+    font-size: 40px;
+}
